@@ -1,1 +1,5 @@
-Desarrollar una plataforma de votación descentralizada que promueva la participación ciudadana de forma inclusiva, segura y transparente, utilizando tecnología blockchain para garantizar la inmutabilidad y veracidad de los votos. Esta solución permitirá que las comunidades tomen decisiones sobre asuntos locales y proyectos comunitarios sin necesidad de intermediarios, con acceso desde cualquier dispositivo y lugar. Además, la plataforma facilitará la personalización de cada votación según las necesidades específicas y brindará herramientas para el monitoreo en tiempo real del proceso de votación.
+### Objetivo
+
+| Código     | Descripción                                                                                              | Estabilidad | Comentarios       |
+|------------|----------------------------------------------------------------------------------------------------------|-------------|-------------------|
+| OBJ–01     | Crear una plataforma de votación descentralizada que permita a las comunidades tomar decisiones locales de manera inclusiva, transparente y sin intermediarios, utilizando tecnología blockchain para asegurar la inmutabilidad y veracidad de los votos. | Alta        | Ninguno           |
