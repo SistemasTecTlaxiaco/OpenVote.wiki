@@ -1,14 +1,9 @@
-### Objetivos del Sistema
 
-| Código     | Descripción                                                                                              | Estabilidad | Comentarios       |
-|------------|----------------------------------------------------------------------------------------------------------|-------------|-------------------|
-| OBJ–01     | Facilitar la toma de decisiones comunitarias a través de un sistema de votación descentralizado, accesible desde cualquier dispositivo y ubicación. | Alta        | Ninguno           |
-| OBJ–02     | Asegurar la inmutabilidad y transparencia de cada voto mediante la integración de tecnología blockchain. | Alta        | Ninguno           |
-| OBJ–03     | Proporcionar una interfaz de usuario intuitiva que permita a los votantes participar en el proceso sin barreras técnicas. | Alta        | Ninguno           |
-| OBJ–04     | Permitir el seguimiento en tiempo real de las votaciones por parte de los organizadores, asegurando visibilidad y control durante todo el proceso. | Alta        | Ninguno           |
-| OBJ–05     | Ofrecer opciones de personalización para adaptar el sistema a distintos tipos de votaciones, desde elecciones locales hasta decisiones sobre proyectos y presupuestos comunitarios. | Alta        | Ninguno           |
-| OBJ–06     | Garantizar la protección de los datos personales de los usuarios mediante mecanismos de cifrado y autenticación segura. | Alta        | Ninguno           |
-| OBJ–07     | Implementar un sistema de notificaciones que informe a los usuarios sobre nuevas votaciones, resultados y otros eventos relevantes. | Alta        | Ninguno           |
-| OBJ–08     | Asegurar la escalabilidad del sistema para soportar una cantidad creciente de usuarios y votaciones simultáneas. | Alta        | Ninguno           |
-| OBJ–09     | Proporcionar herramientas de análisis y generación de reportes automáticos al final de cada votación para una toma de decisiones más eficiente. | Alta        | Ninguno           |
-| OBJ–10     | Garantizar la disponibilidad y estabilidad del sistema, minimizando tiempos de inactividad y errores técnicos durante el proceso de votación. | Alta        | Ninguno           |
+Objetivo Asociado | Gestión | Descripción
+-- | -- | --
+OBJ–03, OBJ–06 | Gestión de Usuarios | La aplicación gestiona el registro de los usuarios (votantes y administradores), verificando su identidad mediante mecanismos seguros. Gestiona roles, asignando permisos específicos para votar, configurar elecciones o auditar.
+OBJ–05 | Gestión de Elecciones | Gestiona la creación de procesos electorales, incluyendo la definición de cargos, candidatos y reglas de votación (fechas, duración, etc.).
+OBJ–02, OBJ–03 | Gestión de Votos | Facilita la emisión de votos asegurando que cada votante solo pueda votar una vez, y que el voto sea contado de forma segura.
+OBJ–04, OBJ–09 | Gestión de Resultados | Gestiona el conteo de los votos, asegurando que todos los votos válidos sean contabilizados correctamente y de manera transparente.
+OBJ–07 | Gestión de Comunicaciones | La aplicación gestiona notificaciones a los usuarios sobre eventos importantes, como la apertura de urnas, fechas límite o la publicación de resultados.
+
