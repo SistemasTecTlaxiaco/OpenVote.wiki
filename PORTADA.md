@@ -5,7 +5,9 @@
  **Documento de Requisitos del Sistema**
 
 **Versión X.Y**  
-**Fecha:** 28 de octubre del 2024
+**Fecha:** 
+
+28 de octubre del 2024
 
 
 
